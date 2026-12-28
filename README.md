@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Bhushan Dilip Bhole 👋
 
-<!--
-**integrowtech12-arch/integrowtech12-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder & Entrepreneur** based in **Pune, Maharashtra, India** — building technology, staffing, HR, and D2C consumer brands.
 
-Here are some ideas to get you started:
+### Our Organizations & Ventures
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Organization | Focus | Website |
+| :--- | :--- | :--- |
+| [**InteGrowTech**](https://github.com/integrowtech) | Business Websites, Local SEO / GBP, Digital Marketing & Custom Software | [integrowtech.in](https://integrowtech.in) |
+| [**TalentBizz**](https://github.com/talentbizz) | Recruitment, Permanent & Contract Staffing, Payroll & Project Outsourcing | [talentbizz.com](https://www.talentbizz.com) |
+| [**JobGain HR Solutions**](https://github.com/jobgain) | Talent Acquisition & End-to-End HR Solutions | — |
+| [**Foocra Foods LLP**](https://github.com/foocra) | Traditional Indian Foods & D2C Snacks (Papad, Masalas, Pickles & Chips) | [foocra.com](https://foocra.com) |
+
+---
+
+> All active company and client repositories are managed privately inside their respective GitHub Organizations above.
